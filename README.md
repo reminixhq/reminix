@@ -11,6 +11,7 @@ Reminix gives you a single structured workspace for every ongoing project—**Wh
 - **Documentation:** [reminix.com/docs](https://reminix.com/docs/)
 - **Remote MCP Endpoint:** `https://mcp.reminix.com/mcp`
 - **Agent Skill:** [`reminixhq/skills`](https://github.com/reminixhq/skills)
+- **X:** [@reminixhq](https://x.com/reminixhq)
 
 ## Key Capabilities
 
