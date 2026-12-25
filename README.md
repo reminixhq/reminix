@@ -2,31 +2,32 @@
 
 **One shared home for your projects across ChatGPT, Claude, and Gemini.**
 
-Reminix gives you a single structured workspace for every ongoing project—**Where Things Stand**, **Facts & Decisions**, **Documents**, **Files**, and **Standing Rules**—so every AI assistant and coding agent starts with the same up-to-date context.
+Reminix keeps your project status, pinned facts, decisions, docs, private files, and rules in sync across every AI assistant and coding agent you use.
+
+## What It Does
+
+- **One shared workspace:** Connect ChatGPT, Claude, Gemini, and MCP-compatible coding agents to the same live project context—without copy-pasting background into every new chat.
+- **Per-assistant permissions:** Grant each connected tool read or write access per project, and revoke access anytime.
+- **Proposals and 1-click undo:** Review AI-proposed updates before they land, or let trusted tools update directly with full history and instant undo.
+- **Docs, files, and rules together:** Keep specs, notes, PDFs, diagrams, and working rules alongside your project's current status.
 
 ## Get Started
 
 - **Website:** [reminix.com](https://reminix.com)
-- **Web Workspace:** [app.reminix.com](https://app.reminix.com)
-- **Documentation:** [reminix.com/docs](https://reminix.com/docs/)
+- **Documentation:** [reminix.com/docs/](https://reminix.com/docs/)
+- **Web App:** [app.reminix.com](https://app.reminix.com)
 - **Remote MCP Endpoint:** `https://mcp.reminix.com/mcp`
-- **Agent Skill:** [`reminixhq/skills`](https://github.com/reminixhq/skills)
 - **X:** [@reminixhq](https://x.com/reminixhq)
 
-## Key Capabilities
+## Repositories
 
-- **Cross-Assistant Continuity:** Connect ChatGPT, Claude, Gemini, and MCP-compatible coding agents to the same live project memory over OAuth 2.1 (PKCE `S256` + Dynamic Client Registration).
-- **Scoped Permissions:** Grant each connected assistant `read` or `write` access per project, and revoke access anytime.
-- **Proposals & 1-Click Undo:** Review AI-proposed updates in your Proposals inbox or let trusted tools apply changes directly with full revision history and instant undo.
-- **Private Files & Docs:** Keep Markdown documents, specs, PDFs, and diagrams alongside structured facts and standing rules.
+- [`reminixhq/skills`](https://github.com/reminixhq/skills) — Official Reminix Agent Skill for AI assistants and coding agents
 
-## Feedback & Issue Tracking
+## Feedback & Security
 
-This repository is the public product hub and issue tracker for Reminix:
-
-- **Bug reports & feature requests:** Open an issue in this repository.
-- **Security reports:** See our [Security Policy](https://github.com/reminixhq/.github/blob/main/SECURITY.md) or email [security@reminix.com](mailto:security@reminix.com).
+- **Bug reports & feature requests:** Open an issue in [Issues](https://github.com/reminixhq/reminix/issues) or join [Discussions](https://github.com/reminixhq/reminix/discussions).
+- **Security disclosures:** See [SECURITY.md](https://github.com/reminixhq/.github/blob/main/SECURITY.md) or email [security@reminix.com](mailto:security@reminix.com).
 
 ---
 
-> **Note:** Content in this repository is synchronized automatically by the Reminix Release App. Issues and community feedback are actively monitored here.
+*Built by [Omsome](https://omsome.com). Public repositories in `reminixhq` are synced and released automatically by the Reminix Release App.*
